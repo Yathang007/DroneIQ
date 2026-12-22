@@ -1,0 +1,170 @@
+
+{
+    "normal_patrol": {
+        "name": "Normal Daytime Patrol",
+        "description": "Routine vehicle and pedestrian activity.",
+        "start_time": "2026-12-21T12:00:00",
+        "duration_seconds": 600,
+        "battery": 95,
+        "altitude": 35,
+        "objects": [
+            {
+                "track_id": "V001",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "main_gate",
+                "start": 0,
+                "end": 60,
+                "activity": "entering"
+            },
+            {
+                "track_id": "V001",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "garage",
+                "start": 60,
+                "end": 300,
+                "activity": "parked"
+            },
+            {
+                "track_id": "P001",
+                "object_type": "person",
+                "label": "Person",
+                "zone": "parking",
+                "start": 90,
+                "end": 180,
+                "activity": "walking"
+            }
+        ]
+    },
+    "midnight_loitering": {
+        "name": "Midnight Loitering",
+        "description": "A person remains near the main gate after hours.",
+        "start_time": "2026-12-22T00:00:00",
+        "duration_seconds": 420,
+        "battery": 80,
+        "altitude": 35,
+        "objects": [
+            {
+                "track_id": "P002",
+                "object_type": "person",
+                "label": "Person",
+                "zone": "main_gate",
+                "start": 30,
+                "end": 360,
+                "activity": "standing"
+            }
+        ]
+    },
+    "repeated_vehicle": {
+        "name": "Repeated Vehicle Entry",
+        "description": "The same simulated truck enters twice.",
+        "start_time": "2026-12-21T14:00:00",
+        "duration_seconds": 900,
+        "battery": 90,
+        "altitude": 35,
+        "objects": [
+            {
+                "track_id": "V002",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "main_gate",
+                "start": 0,
+                "end": 60,
+                "activity": "entering"
+            },
+            {
+                "track_id": "V002",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "garage",
+                "start": 60,
+                "end": 240,
+                "activity": "parked"
+            },
+            {
+                "track_id": "V002",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "main_gate",
+                "start": 240,
+                "end": 300,
+                "activity": "exiting"
+            },
+            {
+                "track_id": "V002",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "main_gate",
+                "start": 600,
+                "end": 660,
+                "activity": "entering"
+            },
+            {
+                "track_id": "V002",
+                "object_type": "truck",
+                "label": "Blue Ford F150",
+                "color": "blue",
+                "zone": "parking",
+                "start": 660,
+                "end": 900,
+                "activity": "parked"
+            }
+        ]
+    },
+    "restricted_intrusion": {
+        "name": "Restricted Zone Intrusion",
+        "description": "An unauthorized person enters a restricted area.",
+        "start_time": "2026-12-21T23:00:00",
+        "duration_seconds": 360,
+        "battery": 75,
+        "altitude": 35,
+        "objects": [
+            {
+                "track_id": "P003",
+                "object_type": "person",
+                "label": "Person",
+                "zone": "restricted_zone",
+                "start": 60,
+                "end": 300,
+                "activity": "walking",
+                "authorized": false
+            }
+        ]
+    },
+    "emergency": {
+        "name": "Multiple Security and Safety Incidents",
+        "description": "Simultaneous loitering, intrusion and low battery.",
+        "start_time": "2026-12-22T01:00:00",
+        "duration_seconds": 420,
+        "battery": 18,
+        "altitude": 8,
+        "objects": [
+            {
+                "track_id": "P004",
+                "object_type": "person",
+                "label": "Person",
+                "zone": "main_gate",
+                "start": 0,
+                "end": 360,
+                "activity": "standing"
+            },
+            {
+                "track_id": "P005",
+                "object_type": "person",
+                "label": "Person",
+                "zone": "restricted_zone",
+                "start": 60,
+                "end": 300,
+                "activity": "walking",
+                "authorized": false
+            }
+        ]
+    }
+}
